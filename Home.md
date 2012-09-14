@@ -3,7 +3,7 @@ Ecwid-mailchimp provides access to [MailChimp API v1.3](http://apidocs.mailchimp
 Refer to the [javadoc pages](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/index.html) to learn how to use Ecwid-mailchimp.
 
 Currently Ecwid-mailchimp itself has wrappers for a limited number of MailChimp API methods only.
-However, it is very easy to extend [extend][Extending-API] the API and add support for any method you need.
+However, it is very easy to extend [extend][[Extending-API]] the API and add support for any method you need.
 
 ***
 
