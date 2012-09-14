@@ -11,7 +11,7 @@ However, it is very easy to extend the API and add support for any method you ne
 
 3. Add necessary fields to your class and mark them with the [MailChimpObject.Field](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/com/ecwid/mailchimp/MailChimpObject.Field.html) annotation. 
 
-For example, look at the [_listBatchSubscribe_ method implementation](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/main/java/com/ecwid/mailchimp/method/list/ListBatchSubscribe.java) to understand it better.
+For example, look at the [listBatchSubscribe](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/main/java/com/ecwid/mailchimp/method/list/ListBatchSubscribe.java) method implementation to understand it better.
 
 ***
 
