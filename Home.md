@@ -5,8 +5,8 @@ Refer to the [javadoc pages](http://ecwid.github.com/ecwid-mailchimp/site/apidoc
 
 Ecwid-mailchimp is accessible as maven artifact, just add the following dependency declaration to your pom:
 
-<dependency>
-  <groupId>com.ecwid</groupId>
-  <artifactId>ecwid-mailchimp</artifactId>
-  <version>1.2</version>
-</dependency>
+    <dependency>
+        <groupId>com.ecwid</groupId>
+        <artifactId>ecwid-mailchimp</artifactId>
+        <version>1.2</version>
+    </dependency>
