@@ -12,5 +12,5 @@ Ecwid-mailchimp is accessible as maven artifact, just add the following dependen
     <dependency>
         <groupId>com.ecwid</groupId>
         <artifactId>ecwid-mailchimp</artifactId>
-        <version>1.3</version>
+        <version>1.3.0.1</version>
     </dependency>
