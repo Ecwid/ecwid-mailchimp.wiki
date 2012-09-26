@@ -11,7 +11,7 @@ Here is some sample code showing how to use the wrapper.
 
 Suppose you want to subscribe a person to your list and then check his status. That's easy:
 
-        // Holds a subscriber's merge_vars info (see http://apidocs.mailchimp.com/api/1.3/listsubscribe.func.php )
+	// Holds a subscriber's merge_vars info (see http://apidocs.mailchimp.com/api/1.3/listsubscribe.func.php )
 	public static class MergeVars extends MailChimpObject {
 		@Field
 		public String EMAIL, FNAME, LNAME;
@@ -25,11 +25,11 @@ Suppose you want to subscribe a person to your list and then check his status. T
 		}
 	}
 
-        ...
+	...
 
 	MailChimpClient mailChimpClient = new MailChimpClient(); // reuse the same client object whenever possible
 	
-        // Subscribe a person
+	// Subscribe a person
 	ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
 	listSubscribeMethod.apikey = "******";
 	listSubscribeMethod.id = "******";
@@ -39,7 +39,7 @@ Suppose you want to subscribe a person to your list and then check his status. T
 	listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
 	mailChimpClient.execute(listSubscribeMethod);
 
-        // check his status
+	// check his status
 	ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
 	listMemberInfoMethod.apikey = "******";
 	listMemberInfoMethod.id = "******";
