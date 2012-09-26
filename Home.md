@@ -9,7 +9,7 @@ However, it is very easy to [[extend|Extending-API]] the API and add support for
 ### Sample code
 Here is some sample code showing how to use the wrapper. 
 
-Suppose you want to subscribe a person to your list. That's easy:
+Suppose you want to subscribe a person to your list and then check his status. That's easy:
 
 	public static class MergeVars extends MailChimpObject {
 		@Field
@@ -26,8 +26,9 @@ Suppose you want to subscribe a person to your list. That's easy:
 
         ...
 
-	MailChimpClient mailChimpClient = new MailChimpClient();
+	MailChimpClient mailChimpClient = new MailChimpClient(); // reuse the same client object whenever possible
 	
+        // Subscribe a person
 	ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
 	listSubscribeMethod.apikey = "******";
 	listSubscribeMethod.id = "******";
@@ -35,19 +36,17 @@ Suppose you want to subscribe a person to your list. That's easy:
 	listSubscribeMethod.double_optin = false;
 	listSubscribeMethod.update_existing = true;
 	listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
-		
 	mailChimpClient.execute(listSubscribeMethod);
 
-Then you want to check the subscriber's status:
-
-		ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
-		listMemberInfoMethod.apikey = apiKey;
-		listMemberInfoMethod.id = listId;
-		listMemberInfoMethod.email_address = Arrays.asList("vasya-pupkin@example.com");
+        // check his status
+	ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
+	listMemberInfoMethod.apikey = apiKey;
+	listMemberInfoMethod.id = listId;
+	listMemberInfoMethod.email_address = Arrays.asList("vasya-pupkin@example.com");
 		
-		ListMemberInfoResult listMemberInfoResult = client.execute(listMemberInfoMethod);
-		MemberInfo info = listMemberInfoResult.data.get(0);
-		System.out.println(info.email + ": "+  info.status);
+	ListMemberInfoResult listMemberInfoResult = mailChimpClient.execute(listMemberInfoMethod);
+	MemberInfo info = listMemberInfoResult.data.get(0);
+	System.out.println(info.email + ": "+  info.status);
 
 ### Maven integration
 
