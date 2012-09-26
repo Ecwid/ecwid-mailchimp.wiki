@@ -8,6 +8,7 @@ However, it is very easy to [[extend|Extending-API]] the API and add support for
 
 ### Sample code
 Here is some sample code showing how to use the wrapper. 
+
 Suppose you want to subscribe a person to your list. That's easy:
 
 	public static class MergeVars extends MailChimpObject {
@@ -22,20 +23,31 @@ Suppose you want to subscribe a person to your list. That's easy:
 			this.LNAME = lname;
 		}
 	}
+
+        ...
+
+	MailChimpClient mailChimpClient = new MailChimpClient();
 	
-	public void subscribe() throws Exception {
-		MailChimpClient mailChimpClient = new MailChimpClient();
+	ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
+	listSubscribeMethod.apikey = "******";
+	listSubscribeMethod.id = "******";
+	listSubscribeMethod.email_address = "vasya-pupkin@example.com";
+	listSubscribeMethod.double_optin = false;
+	listSubscribeMethod.update_existing = true;
+	listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
 		
-		ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
-		listSubscribeMethod.apikey = "******";
-		listSubscribeMethod.id = "******";
-		listSubscribeMethod.email_address = "vasya-pupkin@example.com";
-		listSubscribeMethod.double_optin = false;
-		listSubscribeMethod.update_existing = false;
-		listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
+	mailChimpClient.execute(listSubscribeMethod);
+
+Then you want to check the subscriber's status:
+
+		ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
+		listMemberInfoMethod.apikey = apiKey;
+		listMemberInfoMethod.id = listId;
+		listMemberInfoMethod.email_address = Arrays.asList("vasya-pupkin@example.com");
 		
-		mailChimpClient.execute(listSubscribeMethod);
-	}
+		ListMemberInfoResult listMemberInfoResult = client.execute(listMemberInfoMethod);
+		MemberInfo info = listMemberInfoResult.data.get(0);
+		System.out.println(info.email + ": "+  info.status);
 
 ### Maven integration
 
