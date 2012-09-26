@@ -27,7 +27,8 @@ Suppose you want to subscribe a person to your list and then check his status. T
 
 	...
 
-	MailChimpClient mailChimpClient = new MailChimpClient(); // reuse the same client object whenever possible
+	// reuse the same MailChimpClient object whenever possible
+	MailChimpClient mailChimpClient = new MailChimpClient(); 
 	
 	// Subscribe a person
 	ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
