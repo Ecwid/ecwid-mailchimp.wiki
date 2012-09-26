@@ -40,8 +40,8 @@ Suppose you want to subscribe a person to your list and then check his status. T
 
         // check his status
 	ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
-	listMemberInfoMethod.apikey = apiKey;
-	listMemberInfoMethod.id = listId;
+	listMemberInfoMethod.apikey = "******";
+	listMemberInfoMethod.id = "******";
 	listMemberInfoMethod.email_address = Arrays.asList("vasya-pupkin@example.com");
 		
 	ListMemberInfoResult listMemberInfoResult = mailChimpClient.execute(listMemberInfoMethod);
