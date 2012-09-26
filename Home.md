@@ -7,7 +7,35 @@ Currently Ecwid-mailchimp itself has wrappers for a limited number of MailChimp 
 However, it is very easy to [[extend|Extending-API]] the API and add support for any method you need.
 
 ### Sample code
-Here is some sample code showing how to use the wrapper.
+Here is some sample code showing how to use the wrapper. 
+Suppose you want to subscribe a person to your list. That's easy:
+
+	public static class MergeVars extends MailChimpObject {
+		@Field
+		public String EMAIL, FNAME, LNAME;
+
+		public MergeVars() { }
+		
+		public MergeVars(String email, String fname, String lname) {
+			this.EMAIL = email;
+			this.FNAME = fname;
+			this.LNAME = lname;
+		}
+	}
+	
+	public void subscribe() throws Exception {
+		MailChimpClient mailChimpClient = new MailChimpClient();
+		
+		ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
+		listSubscribeMethod.apikey = "******";
+		listSubscribeMethod.id = "******";
+		listSubscribeMethod.email_address = "vasya-pupkin@example.com";
+		listSubscribeMethod.double_optin = false;
+		listSubscribeMethod.update_existing = false;
+		listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
+		
+		mailChimpClient.execute(listSubscribeMethod);
+	}
 
 ### Maven integration
 
