@@ -50,7 +50,7 @@ Suppose you want to subscribe a person to your list and then check his status. T
 	MemberInfo info = listMemberInfoResult.data.get(0);
 	System.out.println(info.email + ": "+  info.status);
 
-This sample can be found in [source code](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/test/java/com/ecwid/mailchimp/samples/HelloMailChimp.java)
+This sample can be found in [source code](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/test/java/com/ecwid/mailchimp/samples/HelloMailChimp.java).
 
 ### Maven integration
 
