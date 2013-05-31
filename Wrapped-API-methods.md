@@ -1,4 +1,4 @@
-## List Related methods
+### List Related methods
 
 * http://apidocs.mailchimp.com/api/1.3/listbatchsubscribe.func.php
 * http://apidocs.mailchimp.com/api/1.3/listbatchunsubscribe.func.php
@@ -22,22 +22,21 @@
 * http://apidocs.mailchimp.com/api/1.3/listunsubscribe.func.php
 * http://apidocs.mailchimp.com/api/1.3/listupdatemember.func.php
 
-## Campaign Related methods
+### Campaign Related methods
 * http://apidocs.mailchimp.com/api/1.3/campaigncreate.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaigndelete.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsegmenttest.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsendnow.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsendtest.func.php
 
-# Security Related methods
+### Security Related methods
 * http://apidocs.mailchimp.com/api/1.3/apikeyadd.func.php
 * http://apidocs.mailchimp.com/api/1.3/apikeyexpire.func.php
 * http://apidocs.mailchimp.com/api/1.3/apikeys.func.php
 
-## Template Related methods
+### Template Related methods
 * http://apidocs.mailchimp.com/api/1.3/templates.func.php
 
-## Helper methods
+### Helper methods
 * http://apidocs.mailchimp.com/api/1.3/generatetext.func.php
 * http://apidocs.mailchimp.com/api/1.3/getaccountdetails.func.php
-
