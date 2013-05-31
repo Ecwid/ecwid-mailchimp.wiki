@@ -1,3 +1,6 @@
+Below is the list of MailChimp API methods wrapped by the library.
+It is very easy to [[extend|Extending-API]] the API and add support for any method you need. Contributions are welcome.
+
 ### List Related methods
 
 * http://apidocs.mailchimp.com/api/1.3/listbatchsubscribe.func.php
