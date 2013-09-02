@@ -5,9 +5,16 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 ### List Related methods
 
 **MailChimp API v2.0**
+* http://apidocs.mailchimp.com/api/2.0/lists/batch-subscribe.php
+* http://apidocs.mailchimp.com/api/2.0/lists/batch-unsubscribe.php
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-grouping-add.php
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-grouping-del.php
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-groupings.php
+* http://apidocs.mailchimp.com/api/2.0/lists/member-info.php
+* http://apidocs.mailchimp.com/api/2.0/lists/members.php
+* http://apidocs.mailchimp.com/api/2.0/lists/subscribe.php
+* http://apidocs.mailchimp.com/api/2.0/lists/unsubscribe.php
+* http://apidocs.mailchimp.com/api/2.0/lists/update-member.php
 
 **MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/listbatchsubscribe.func.php
