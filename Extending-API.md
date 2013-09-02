@@ -3,7 +3,7 @@ However, it is very easy to extend the API and add support for any method you ne
 
 1. Create a subclass of [MailChimpMethod](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/com/ecwid/mailchimp/MailChimpMethod.html).
 
-2. Mark the class with the [MailChimpMethod.Method](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/com/ecwid/mailchimp/MailChimpMethod.Method.html) annotation. The annotation is used to specify the corresponding MailChimp API method name and the API version to be used to execute the method.
+2. Mark the class with the [MailChimpMethod.Method](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/com/ecwid/mailchimp/MailChimpMethod.Method.html) annotation. The annotation specifies the corresponding MailChimp API method name and the API version to be used to execute the method.
 
 3. Add necessary fields to your class and mark them with the [MailChimpObject.Field](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/com/ecwid/mailchimp/MailChimpObject.Field.html) annotation. 
 
