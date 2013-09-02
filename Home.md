@@ -1,5 +1,5 @@
 ### General info
-Ecwid-mailchimp provides access to [MailChimp API v1.3](http://apidocs.mailchimp.com/api/1.3/) methods from Java code.
+Ecwid-mailchimp provides access to MailChimp API [v2.0](http://apidocs.mailchimp.com/api/2.0/) and [v1.3](http://apidocs.mailchimp.com/api/1.3/) methods from Java code.
 
 Refer to the [javadoc pages](http://ecwid.github.com/ecwid-mailchimp/site/apidocs/index.html) to learn how to use Ecwid-mailchimp.
 
