@@ -3,7 +3,7 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 **Contributions are welcome!**
 
 ### List Related methods
-
+**MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/listbatchsubscribe.func.php
 * http://apidocs.mailchimp.com/api/1.3/listbatchunsubscribe.func.php
 * http://apidocs.mailchimp.com/api/1.3/listinterestgroupingadd.func.php
@@ -27,6 +27,7 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 * http://apidocs.mailchimp.com/api/1.3/listupdatemember.func.php
 
 ### Campaign Related methods
+**MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/campaigncreate.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaigndelete.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsegmenttest.func.php
@@ -34,13 +35,16 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 * http://apidocs.mailchimp.com/api/1.3/campaignsendtest.func.php
 
 ### Security Related methods
+**MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/apikeyadd.func.php
 * http://apidocs.mailchimp.com/api/1.3/apikeyexpire.func.php
 * http://apidocs.mailchimp.com/api/1.3/apikeys.func.php
 
 ### Template Related methods
+**MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/templates.func.php
 
 ### Helper methods
+**MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/generatetext.func.php
 * http://apidocs.mailchimp.com/api/1.3/getaccountdetails.func.php
