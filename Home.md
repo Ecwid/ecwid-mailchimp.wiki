@@ -11,7 +11,7 @@ Here is some sample code showing how to use the wrapper.
 
 Suppose you want to subscribe a person to your list and then check his status. That's easy:
 
-	// Holds a subscriber's merge_vars info (see http://apidocs.mailchimp.com/api/1.3/listsubscribe.func.php )
+	// Holds a subscriber's merge_vars info (see http://apidocs.mailchimp.com/api/2.0/lists/subscribe.php )
 	public static class MergeVars extends MailChimpObject {
 		@Field
 		public String EMAIL, FNAME, LNAME;
@@ -31,26 +31,27 @@ Suppose you want to subscribe a person to your list and then check his status. T
 	MailChimpClient mailChimpClient = new MailChimpClient(); 
 	
 	// Subscribe a person
-	ListSubscribeMethod listSubscribeMethod = new ListSubscribeMethod();
-	listSubscribeMethod.apikey = "******";
-	listSubscribeMethod.id = "******";
-	listSubscribeMethod.email_address = "vasya-pupkin@example.com";
-	listSubscribeMethod.double_optin = false;
-	listSubscribeMethod.update_existing = true;
-	listSubscribeMethod.merge_vars = new MergeVars("vasya-pupkin@example.com", "Vasya", "Pupkin");
-	mailChimpClient.execute(listSubscribeMethod);
+        SubscribeMethod subscribeMethod = new SubscribeMethod();
+        subscribeMethod.apikey = apikey;
+        subscribeMethod.id = listId;
+        subscribeMethod.email = new Email();
+        subscribeMethod.email.email = email;
+        subscribeMethod.double_optin = false;
+        subscribeMethod.update_existing = true;
+        subscribeMethod.merge_vars = new MergeVars(email, "Vasya", "Pupkin");
+        mailChimpClient.execute(subscribeMethod);
 
 	// check his status
-	ListMemberInfoMethod listMemberInfoMethod = new ListMemberInfoMethod();
-	listMemberInfoMethod.apikey = "******";
-	listMemberInfoMethod.id = "******";
-	listMemberInfoMethod.email_address = Arrays.asList("vasya-pupkin@example.com");
-		
-	ListMemberInfoResult listMemberInfoResult = mailChimpClient.execute(listMemberInfoMethod);
-	MemberInfo info = listMemberInfoResult.data.get(0);
-	System.out.println(info.email + ": "+  info.status);
+	MemberInfoMethod memberInfoMethod = new MemberInfoMethod();
+	memberInfoMethod.apikey = apikey;
+	memberInfoMethod.id = listId;
+	memberInfoMethod.emails = Arrays.asList(subscribeMethod.email);
 
-This sample can be found in [source code](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/test/java/com/ecwid/mailchimp/samples/v1_3/HelloMailChimp.java).
+	MemberInfoResult memberInfoResult = mailChimpClient.execute(memberInfoMethod);
+	MemberInfoData data = memberInfoResult.data.get(0);
+	System.out.println(data.email+"'s status is "+data.status);
+
+This sample can be found in [source code](https://github.com/Ecwid/ecwid-mailchimp/blob/master/src/test/java/com/ecwid/mailchimp/samples/v2_0/HelloMailChimp.java).
 
 ### Maven integration
 
@@ -59,5 +60,5 @@ Ecwid-mailchimp is accessible as maven artifact, just add the following dependen
     <dependency>
         <groupId>com.ecwid</groupId>
         <artifactId>ecwid-mailchimp</artifactId>
-        <version>1.3.0.7</version>
+        <version>2.0.0.0</version>
     </dependency>
