@@ -24,6 +24,6 @@ In order to run the existing tests it should be enough to do the following:
                                 <mailchimp.test.listid>*******</mailchimp.test.listid>
                         </properties>
 
-2. Run the test using the following command line:
+2. Run the tests using the following command line:
 
     mvn test
