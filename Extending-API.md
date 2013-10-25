@@ -20,8 +20,8 @@ In order to run the existing tests it should be enough to do the following:
 1. Add the following properties to '~/.m2/settings.xml':
 
                         <properties>
-                                <mailchimp.test.apikey>5749383366976d104bb745f95b888765-us5</mailchimp.test.apikey>
-                                <mailchimp.test.listid>849cd04cbe</mailchimp.test.listid>
+                                <mailchimp.test.apikey>*******</mailchimp.test.apikey>
+                                <mailchimp.test.listid>*******</mailchimp.test.listid>
                         </properties>
 
 2. Run the test using the following command line:
