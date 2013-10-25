@@ -10,6 +10,7 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-grouping-add.php
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-grouping-del.php
 * http://apidocs.mailchimp.com/api/2.0/lists/interest-groupings.php
+* http://apidocs.mailchimp.com/api/2.0/lists/list.php
 * http://apidocs.mailchimp.com/api/2.0/lists/member-info.php
 * http://apidocs.mailchimp.com/api/2.0/lists/members.php
 * http://apidocs.mailchimp.com/api/2.0/lists/subscribe.php
