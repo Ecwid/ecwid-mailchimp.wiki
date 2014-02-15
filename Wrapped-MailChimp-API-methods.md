@@ -44,9 +44,14 @@ It is very easy to [[extend|Extending-API]] the API and add support for any meth
 **MailChimp API v1.3**
 * http://apidocs.mailchimp.com/api/1.3/campaigncreate.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaigndelete.func.php
+* http://apidocs.mailchimp.com/api/1.3/campaignecommorderadd.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsegmenttest.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsendnow.func.php
 * http://apidocs.mailchimp.com/api/1.3/campaignsendtest.func.php
+
+### Ecomm Related Methods
+**MailChimp API v2.0**
+* http://apidocs.mailchimp.com/api/2.0/ecomm/order-add.php
 
 ### Security Related methods
 **MailChimp API v1.3**
