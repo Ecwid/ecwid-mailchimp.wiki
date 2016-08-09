@@ -1,3 +1,7 @@
+### Deprecation
+
+This project has now been deprecated. [MaleOrang](https://github.com/Ecwid/maleorang) is its replacement.
+
 ### General info
 Ecwid-mailchimp provides access to MailChimp API [v2.0](http://apidocs.mailchimp.com/api/2.0/) and [v1.3](http://apidocs.mailchimp.com/api/1.3/) methods from Java code.
 
